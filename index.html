@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #1a1a40, #3a1c71, #d76d77);
+      background-size: 400% 400%;
+      animation: gradientShift 16s ease infinite;
+    }
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .community-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 1.5rem;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 은은하게 떠다니는 빛 입자 */
+    .glow {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .glow1 {
+      width: 380px;
+      height: 380px;
+      background: #ff6ec4;
+      top: -100px;
+      left: -100px;
+      animation: float1 12s ease-in-out infinite;
+    }
+
+    .glow2 {
+      width: 420px;
+      height: 420px;
+      background: #7873f5;
+      bottom: -120px;
+      right: -100px;
+      animation: float2 14s ease-in-out infinite;
+    }
+
+    @keyframes float1 {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(80px, 60px); }
+    }
+
+    @keyframes float2 {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-70px, -50px); }
+    }
+
+    h1 {
+      position: relative;
+      font-size: clamp(3rem, 10vw, 7rem);
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      text-align: center;
+      background: linear-gradient(90deg, #ffffff, #ffd6f2, #c9c1ff, #ffffff);
+      background-size: 300% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shine 5s linear infinite, popIn 1s ease-out;
+      text-shadow: 0 0 40px rgba(255, 255, 255, 0.25);
+    }
+
+    @keyframes shine {
+      to { background-position: 300% center; }
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.7); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .community {
+      position: relative;
+      max-width: 640px;
+      width: 100%;
+      padding: 2rem 2.2rem;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      color: #f2f0ff;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      text-align: center;
+      animation: popIn 1.2s ease-out;
+    }
+
+    .community h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.8rem;
+      background: linear-gradient(90deg, #ffd6f2, #c9c1ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .community p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: rgba(242, 240, 255, 0.85);
+    }
+
+    .community .badge {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.3rem 0.8rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+      color: rgba(242, 240, 255, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <h1>Hello World</h1>
+  </section>
+
+  <section class="community-wrap">
+    <div class="community">
+      <h2>약토피아 커뮤니티</h2>
+      <p>
+        약토피아는 서로의 경험과 정보를 나누며 함께 성장하는 사람들의 모임입니다.
+        (임시 문구입니다 — 실제 소개 내용으로 교체해 주세요.)
+      </p>
+      <span class="badge">TEMP TEXT</span>
+    </div>
+  </section>
+</body>
+</html>
